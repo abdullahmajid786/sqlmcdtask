@@ -1,0 +1,9 @@
+2026-12-14 18:08:25.466211: Preliminaries complete. Initiating ETL process
+2026-12-14 18:08:27.424962: Data extraction complete. Initiating Transformation process
+2026-12-14 18:08:27.435608: Data transformation complete. Initiating Loading process
+2026-12-14 18:08:27.443709: Data saved to CSV file
+2026-12-14 18:08:30.463223: Data loaded to SQL Server Database as a table, Executing queries
+2026-12-14 18:08:30.467239: Query executed: SELECT * FROM Largest_banks
+2026-12-14 18:08:30.471224: Query executed: SELECT AVG(MC_GBP_Billion) AS Avg_MC_GBP_Billion FROM Largest_banks
+2026-12-14 18:08:30.475226: Query executed: SELECT TOP 5 [Bank name] FROM Largest_banks
+2026-12-14 18:08:30.477225: Process Complete
